@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tooleen-garden-jo.github.io/sitemap.xml
